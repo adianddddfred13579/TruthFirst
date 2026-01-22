@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TruthFirst | Fake News Awareness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #222;
+      background: #f7f9fc;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+    }
+    nav {
+      background: white;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      text-decoration: none;
+      color: #2a5298;
+      font-weight: 500;
+    }
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #1e3c72;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #2a5298;
+    }
+    .donate-box {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+      text-align: center;
+    }
+    .donate-box p {
+      margin-bottom: 25px;
+    }
+    .donate-btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 14px 28px;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .razorpay { background: #0b5cff; }
+    .paypal { background: #003087; }
+    footer {
+      background: #1e3c72;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TruthFirst</h1>
+  <p>Empowering everyone — especially underprivileged children — to recognize, question, and stop fake news.</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#fake-news">Fake News</a>
+  <a href="#programs">Programs</a>
+  <a href="#donate">Donate</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    TruthFirst is a non-profit awareness initiative focused on educating people about misinformation and fake news.
+    We work with schools, community centers, and NGOs to help underprivileged children develop critical thinking skills
+    so they can safely navigate social media and the internet.
+  </p>
+</section>
+
+<section id="fake-news">
+  <h2>What Is Fake News?</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>False Information</h3>
+      <p>Fake news is content that is deliberately misleading or completely false, often created to gain attention or money.</p>
+    </div>
+    <div class="card">
+      <h3>Why It Spreads</h3>
+      <p>Social media, emotional headlines, and lack of fact-checking help fake news spread rapidly.</p>
+    </div>
+    <div class="card">
+      <h3>Why It’s Dangerous</h3>
+      <p>It can cause fear, violence, poor decisions, and discrimination — especially among young audiences.</p>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <h2>Our Programs</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>School Workshops</h3>
+      <p>Interactive sessions that teach students how to verify sources and spot misleading content.</p>
+    </div>
+    <div class="card">
+      <h3>Community Outreach</h3>
+      <p>Free awareness drives in low-income communities with simple, practical examples.</p>
+    </div>
+    <div class="card">
+      <h3>Online Resources</h3>
+      <p>Easy-to-understand guides, posters, and videos available for free.</p>
+    </div>
+  </div>
+</section>
+
+<section id="donate">
+  <h2>Support Our Mission</h2>
+  <div class="donate-box">
+    <p>
+      You can support our fake news awareness programs by donating via UPI.
+      Your contribution helps us create free educational material for underprivileged children.
+    </p>
+
+    <h3>Donate via UPI (India)</h3>
+    <p style="font-weight: 500;">UPI ID: <strong>yourname@fampay</strong></p>
+    <p style="font-size: 0.9rem; color: #555;">(Google Pay, PhonePe, Paytm, BHIM supported)</p>
+
+    <!-- Optional QR code image -->
+    <!-- <img src="upi-qr.png" alt="UPI QR Code" style="max-width:200px; margin-top:15px;"> -->
+
+    <hr style="margin: 30px 0;">
+
+    <h3>International Donations</h3>
+    <p style="font-size: 0.95rem;">
+      At the moment, we are unable to accept international or card payments.
+      If you would like to support us from outside India, please contact us for alternative ways to help.
+    </p>
+
+    <p style="font-size: 0.85rem; color: #777; margin-top: 20px;">
+      <em>Note: This initiative is currently student-led and non-registered. Donations are voluntary and non-refundable.</em>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 TruthFirst. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
